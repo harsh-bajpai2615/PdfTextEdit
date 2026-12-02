@@ -133,3 +133,7 @@ brew install poppler     # or: apt install poppler-utils
 ## Licence
 
 MIT
+
+---
+
+A [personal project](https://ramyaventures.in/projects/pdf-text-edit) of [Harsh Bajpai](https://ramyaventures.in/people/harsh), co-founder of [Ramya Ventures Private Limited](https://ramyaventures.in).
